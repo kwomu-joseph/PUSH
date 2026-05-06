@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: Inter, system-ui, sans-serif;
+  color: #1e293b;
+  background: #f1f5f9;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #f8fafc 0%, #eef2ff 100%);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 999px;
+}
+
+@layer components {
+  .dashboard-card {
+    @apply rounded-[28px] border border-slate-200 bg-white shadow-sm;
+  }
+
+  .dashboard-panel {
+    @apply dashboard-card p-6;
+  }
+
+  .table-shell {
+    @apply overflow-hidden rounded-[28px] border border-slate-200 bg-white;
+  }
+
+  .soft-stat {
+    @apply rounded-3xl bg-slate-50 border border-slate-200 p-5;
+  }
+}
+
+@layer base {
+  input, textarea, select {
+    @apply rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 text-slate-700 outline-none transition;
+  }
+
+  input:focus, textarea:focus, select:focus {
+    @apply border-indigo-400 ring-2 ring-indigo-200;
+  }
+
+  button {
+    @apply transition-all duration-200;
+  }
+
+  table {
+    @apply w-full;
+  }
+
+  th {
+    @apply bg-slate-50 text-slate-500 uppercase text-xs tracking-wider;
+  }
+
+  td, th {
+    @apply px-4 py-3;
+  }
+}
